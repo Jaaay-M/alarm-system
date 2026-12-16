@@ -1,11 +1,8 @@
 # Door Alarm System
 
-A simple alarm system which will trigger an alarm and post updates to a web server.
+A low-budget door alarm built from parts I already had. One ESP32 sits on the door, detects movement with an ultrasonic sensor and sounds a buzzer. A second ESP32 hosts a web dashboard, so you can check whether the alarm has been triggered when you're away from the door.
 
-Tried to keep the budget low and created with parts I already had. Used two ESP32
-microcontrollers. One with the sensors and setup on the door for the alarm, the 
-other is to host the web-server for the user see if the alarm has been triggered 
-when they away from the alarm itself.
+The HC-SR04 runs on 5V, but the ESP32's pins use 3.3V logic, so connecting the echo pin directly could damage the board. I used a potential divider to bring the echo signal down to a safe level.
 
 ## Components used:
 - 2x ESP32 Development Board
