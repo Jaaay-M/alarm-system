@@ -51,3 +51,4 @@ extern uint8_t serverAddress[6];
 // Bluetooth MAC address of the web server ESP32
 uint8_t serverAddress[6] = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00};
 ```
+> **Status:** prototype, no longer in development. The Bluetooth link between the two boards is unfinished.
